@@ -36,3 +36,7 @@ Note : You might receive an error like Invalid username/token or access denied e
 if you re-run the push command, you can see a popup alert to connect with GitHub, select "token" and paste the generated token here to push the commit
 
 Note : You will always see the last commit time, not your push time...so if you last commit 1 hour ago, you can see the commit time also 1 hour ago even if you pushed it to GitHub just now. 
+
+11. git clone https://github.com/Milan-Pratap-Sengar/DevOps_1.git --> to clone the repository from the specified path to the local system
+12. git branch b1 --> to create 'b1' branch
+13. git checkout b1 --> to switch to 'b1' branch
