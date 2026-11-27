@@ -26,3 +26,13 @@ output : [master (root-commit) aef0b70] This is my First Commit
 7. git config --global user.email "milanpratap1407@gmail.com" --> In case you commit for the first time, it is used to create your global identity
 8. git config --global user.name "Milan Pratap Sengar" --> --> In case you commit for the first time, it is used to create your global identity
 Note : If you remove --global from the command, it will create your identity only for the current working directory.. If you create another directory, you need to create your identity again.
+
+9. git remote add origin "https://github.com/Milan-Pratap-Sengar/DevOps_1.git" --> to connect your local repository with the remote repository(generally hosted on GitHub)
+10. git push origin master : to push the changes/commits to the remote repository
+Note : You might receive an error like Invalid username/token or access denied etc.
+	It means your Authentication token has expired. To solve it, Simply go to Github->Settings->Developers settings->Personal access tokens->Fine Grained tokens
+	Here, you can generate the tokens for specific time and specific repository
+	Also, while generating the token, you must select "read & write" access to "contents" in permissions section.
+if you re-run the push command, you can see a popup alert to connect with GitHub, select "token" and paste the generated token here to push the commit
+
+Note : You will always see the last commit time, not your push time...so if you last commit 1 hour ago, you can see the commit time also 1 hour ago even if you pushed it to GitHub just now. 
